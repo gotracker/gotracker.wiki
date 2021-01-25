@@ -11,3 +11,4 @@ Work in progress...
 | `mod` | _wip_ |
 | `s3m` | _wip_ |
 | `xm` | _wip_ |
+| `it` | _wip_ |
